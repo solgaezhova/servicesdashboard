@@ -1,0 +1,40 @@
+{
+  "name": "call-center-react-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:mock": "vite --mode mock",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "test": "vitest",
+    "build:pages": "tsc && vite build --mode pages",
+    "preview:pages": "vite preview --mode pages"
+  },
+  "dependencies": {
+    "@fontsource/nunito-sans": "^5.0.0",
+    "azure-maps-control": "^3.0.0",
+    "bootstrap": "^5.3.3",
+    "leaflet": "^1.9.4",
+    "react": "^18.3.1",
+    "react-azure-maps": "^1.0.0",
+    "react-dom": "^18.3.1",
+    "react-leaflet": "^4.2.1",
+    "react-router-dom": "^6.26.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.4.0",
+    "@testing-library/react": "^16.0.0",
+    "@types/leaflet": "^1.9.12",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "eslint": "^9.0.0",
+    "jsdom": "^24.0.0",
+    "typescript": "^5.5.0",
+    "vite": "^5.4.0",
+    "vitest": "^2.0.0"
+  }
+}

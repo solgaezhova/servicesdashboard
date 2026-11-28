@@ -1,0 +1,257 @@
+/* Custom styles replacing the Neutron design system. Colors sampled from the production UI screenshots. */
+
+:root {
+  --neu-navy: #03173c;
+  --neu-blue-90: #003a70;
+  --neu-blue-80: #00467f;
+  --neu-blue-70: #005b99;
+  --neu-blue-60: #0077b6;
+  --neu-blue-50: #2196f3;
+  --neu-blue-10: #d4e5f2;
+  --neu-blue-05: #eef4fb;
+  --neu-orange-60: #d23f31; /* selected-clinic marker: red in the production map */
+  --neu-orange-10: #f7dfcd;
+  --neu-red-70: #a00d25;
+  --neu-red-60: #c8102e;
+  --neu-red-10: #fbe3e6;
+  --neu-gray-70: #4a4a4a;
+  --neu-gray-60: #6b6b6b;
+  --neu-gray-40: #9b9b9b;
+  --neu-gray-20: #d9d9d9;
+  --neu-gray-05: #f4f4f4;
+  --neu-white: #ffffff;
+  --neu-text: #1f1f1f;
+
+  --neu-font: 'Nunito Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --neu-radius-input: 8px;
+  --neu-radius-card: 12px;
+  --neu-shadow-card: 0 1px 4px rgba(0, 0, 0, 0.12);
+  --neu-shadow-panel: 0 4px 16px rgba(0, 0, 0, 0.16);
+  --neu-focus: 0 0 0 3px rgba(0, 119, 182, 0.35);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--neu-font);
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--neu-text);
+  background: var(--neu-gray-05);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 400;
+}
+
+/* ---------------------------------------------------------------- typography & color utilities */
+
+.neu-display-2 { font-size: clamp(2.25rem, 6vw, 3.25rem); line-height: 1.1; font-weight: 400; letter-spacing: 0.01em; }
+.neu-display-5 { font-size: 1.5rem; line-height: 1.3; font-weight: 400; }
+.neu-display-6 { font-size: 1.3rem; line-height: 1.55; font-weight: 400; }
+.neu-text-body { font-size: 1rem; line-height: 1.5; }
+.neu-text-caption { font-size: 0.875rem; line-height: 1.4; }
+
+.neu-text-blue-80 { color: var(--neu-blue-80); }
+.neu-text-blue-70 { color: var(--neu-blue-70); }
+.neu-text-blue-60 { color: var(--neu-blue-60); }
+.neu-text-gray-70 { color: var(--neu-gray-70); }
+.neu-text-gray-60 { color: var(--neu-gray-60); }
+.neu-text-red-70 { color: var(--neu-red-70); }
+.neu-text-red-60 { color: var(--neu-red-60); }
+.neu-text-orange-60 { color: var(--neu-orange-60); }
+
+.neu-bg-blue-10 { background-color: var(--neu-blue-10); }
+.neu-bg-orange-10 { background-color: var(--neu-orange-10); }
+.neu-bg-red-10 { background-color: var(--neu-red-10); }
+
+/* Bootstrap's `rounded` is 6px; the production UI uses larger radii for message boxes. */
+.rounded { border-radius: 16px !important; }
+
+/* Spacing steps beyond Bootstrap's 0–5 scale used by the original markup. */
+@media (min-width: 1400px) {
+  .mt-xxl-6 { margin-top: 4rem !important; }
+}
+
+/* ---------------------------------------------------------------- app shell */
+
+.neu-app { display: flex; flex-direction: column; min-height: 100vh; width: 100%; }
+.neu-app__header { background: var(--neu-navy); color: var(--neu-white); z-index: 100; }
+.neu-app--sticky > .neu-app__header { position: sticky; top: 0; }
+.neu-app__content { flex: 1 0 auto; padding-bottom: 2rem; }
+.neu-app__footer { border-top: 1px solid var(--neu-gray-20); background: var(--neu-gray-05); }
+
+/* ---------------------------------------------------------------- buttons */
+
+.neu-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  padding: 0.5rem 1.75rem;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+.neu-button:focus-visible { outline: none; box-shadow: var(--neu-focus); }
+.neu-button:disabled { cursor: not-allowed; }
+
+.neu-button--primary { background: var(--neu-blue-60); color: var(--neu-white); }
+.neu-button--primary:active:not(:disabled) { background: var(--neu-blue-90); }
+.neu-button--primary:disabled { background: var(--neu-gray-40); color: var(--neu-white); }
+
+.neu-button--secondary { background: transparent; color: var(--neu-blue-70); border-color: var(--neu-blue-60); }
+
+.neu-button--secondary:disabled { color: var(--neu-gray-40); border-color: var(--neu-gray-40); }
+
+.neu-button--tertiary { background: transparent; color: var(--neu-blue-60); padding-inline: 0.75rem; }
+/* Hover styles only on devices that really hover, so they don't stick after a tap on phones. */
+@media (hover: hover) {
+  .neu-button--primary:hover:not(:disabled) { background: var(--neu-blue-90); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2); }
+  .neu-button--secondary:hover:not(:disabled),
+  .neu-button--tertiary:hover:not(:disabled) { background: var(--neu-blue-05); }
+}
+
+.neu-icon { flex: none; }
+
+/* ---------------------------------------------------------------- cards */
+
+.neu-card { background: var(--neu-white); border-radius: var(--neu-radius-card); }
+.neu-card--elevated { box-shadow: var(--neu-shadow-card); }
+.neu-card__header { padding: 1.25rem 1.25rem 0.75rem; gap: 1rem; }
+.neu-card__content { padding: 0.25rem 1.25rem 1.25rem; }
+
+/* ---------------------------------------------------------------- spacing */
+
+.neu-spacing--sm { padding-block: 0.5rem; }
+.neu-spacing--md { padding-block: 1rem; }
+.neu-spacing--lg { padding-block: 2rem; }
+
+/* ---------------------------------------------------------------- spinner */
+
+.neu-feedback { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; text-align: center; color: var(--neu-gray-70); }
+.neu-feedback__label { font-weight: 700; color: var(--neu-blue-80); }
+.neu-spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid var(--neu-blue-10);
+  border-top-color: var(--neu-blue-60);
+  border-radius: 50%;
+  animation: neu-spin 0.8s linear infinite;
+}
+@keyframes neu-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .neu-spinner { animation-duration: 2.4s; } }
+
+/* ---------------------------------------------------------------- form fields */
+
+.neu-field { position: relative; }
+.neu-field__label { display: block; margin-bottom: 0.5rem; font-size: 1.125rem; color: var(--neu-text); }
+.neu-field__tip { margin-top: 0.4rem; font-size: 0.875rem; font-weight: 600; color: var(--neu-text); }
+.neu-field__invalid { margin-top: 0.4rem; font-size: 0.875rem; font-weight: 600; color: var(--neu-red-60); }
+
+.neu-input {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 48px;
+  padding: 0 1rem;
+  background: var(--neu-white);
+  border: 1px solid #767676;
+  border-radius: var(--neu-radius-input);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.neu-input:focus-within,
+.neu-input--focus { border-color: var(--neu-blue-60); box-shadow: 0 0 0 2px var(--neu-blue-60); }
+.neu-input--invalid { border-color: var(--neu-red-60); }
+.neu-input input {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 1.125rem;
+  color: var(--neu-text);
+}
+.neu-input input::placeholder { color: var(--neu-gray-40); }
+.neu-input__icon { color: var(--neu-text); }
+.neu-input__clear {
+  display: inline-flex;
+  padding: 0.25rem;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--neu-gray-60);
+  cursor: pointer;
+}
+.neu-input__clear:hover { background: var(--neu-gray-05); }
+.neu-input__clear:focus-visible { outline: none; box-shadow: var(--neu-focus); }
+
+/* Search dropdown: the panel is drawn only when the dropdown content isn't empty. */
+.neu-search__dropdown { position: absolute; left: 0; right: 0; z-index: 50; margin-top: 4px; }
+.neu-search__dropdown > :not(:empty) {
+  max-height: 280px;
+  overflow-y: auto;
+  padding: 0.5rem 0;
+  background: var(--neu-white);
+  border-radius: var(--neu-radius-input);
+  box-shadow: var(--neu-shadow-panel);
+}
+.neu-search__dropdown a { color: var(--neu-text); text-decoration: none; padding: 0.5rem 1rem !important; }
+.neu-search__dropdown a:hover,
+.neu-search__dropdown a:focus-visible { background: var(--neu-blue-05); outline: none; }
+
+/* Select */
+.neu-select__trigger { justify-content: space-between; font: inherit; text-align: left; cursor: pointer; }
+.neu-select__value { font-size: 1.125rem; color: var(--neu-blue-50); }
+.neu-select__chevron { transition: transform 0.15s; color: var(--neu-text); }
+.neu-select__chevron--open { transform: rotate(180deg); }
+.neu-select__panel {
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  margin-top: 8px;
+  background: var(--neu-white);
+  border-radius: var(--neu-radius-input);
+  box-shadow: var(--neu-shadow-panel);
+  overflow: hidden;
+}
+.neu-select__filter { width: auto; margin: 1rem 1.25rem; }
+.neu-select__list {
+  max-height: 260px;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--neu-gray-20);
+  outline: none;
+}
+.neu-select__option { padding: 0.9rem 1.75rem; font-size: 1.125rem; cursor: pointer; }
+.neu-select__option--active { background: var(--neu-blue-05); }
+.neu-select__option--selected { color: var(--neu-blue-60); font-weight: 700; }
+.neu-select__empty { padding: 0.9rem 1.75rem; color: var(--neu-gray-60); }

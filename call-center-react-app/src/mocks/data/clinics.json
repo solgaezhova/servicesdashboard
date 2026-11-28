@@ -1,0 +1,277 @@
+[
+  {
+    "clinicId": "2",
+    "name": "Silver Lake",
+    "address": "1000 Maple Ave",
+    "location": "Northbrook, TX, 75102",
+    "phoneNumber": "(555) 555-0100",
+    "coordinates": [
+      -96.67,
+      33.1
+    ]
+  },
+  {
+    "clinicId": "3",
+    "name": "Hawthorne",
+    "address": "1137 Oak St",
+    "location": "Westfield, TX, 75103",
+    "phoneNumber": "(555) 555-0101",
+    "coordinates": [
+      -96.89,
+      32.99
+    ]
+  },
+  {
+    "clinicId": "4",
+    "name": "Route 9 and Prairie",
+    "address": "1274 Willow Way",
+    "location": "Lakemont, TX, 75104",
+    "phoneNumber": "(555) 555-0102",
+    "coordinates": [
+      -96.87,
+      32.66
+    ]
+  },
+  {
+    "clinicId": "5",
+    "name": "North Ridgeview",
+    "address": "1411 Cedar Ln",
+    "location": "Ridgeview, TX, 75105",
+    "phoneNumber": "(555) 555-0103",
+    "coordinates": [
+      -96.63,
+      32.95
+    ]
+  },
+  {
+    "clinicId": "6",
+    "name": "Grand Meadows",
+    "address": "1548 Birch Rd",
+    "location": "Grand Meadows, TX, 75106",
+    "phoneNumber": "(555) 555-0104",
+    "coordinates": [
+      -97.0,
+      32.75
+    ]
+  },
+  {
+    "clinicId": "7",
+    "name": "North Lakemont",
+    "address": "1685 Aspen Dr",
+    "location": "Lakemont, TX, 75107",
+    "phoneNumber": "(555) 555-0105",
+    "coordinates": [
+      -96.8,
+      32.93
+    ]
+  },
+  {
+    "clinicId": "8",
+    "name": "Fairfield",
+    "address": "1822 Elm Blvd",
+    "location": "Fairfield, TX, 75108",
+    "phoneNumber": "(555) 555-0106",
+    "coordinates": [
+      -96.7,
+      33.02
+    ]
+  },
+  {
+    "clinicId": "9",
+    "name": "Brookside",
+    "address": "1959 Juniper Ct",
+    "location": "Brookside, TX, 75109",
+    "phoneNumber": "(555) 555-0107",
+    "coordinates": [
+      -97.11,
+      32.73
+    ]
+  },
+  {
+    "clinicId": "10",
+    "name": "Vineyard Hills",
+    "address": "2096 Sycamore Pkwy",
+    "location": "Vineyard Hills, TX, 75110",
+    "phoneNumber": "(555) 555-0108",
+    "coordinates": [
+      -97.08,
+      32.93
+    ]
+  },
+  {
+    "clinicId": "11",
+    "name": "Eastgate",
+    "address": "2233 Pine St",
+    "location": "Fort Harmon, TX, 75111",
+    "phoneNumber": "(555) 555-0109",
+    "coordinates": [
+      -97.19,
+      32.76
+    ]
+  },
+  {
+    "clinicId": "12",
+    "name": "Stone Creek",
+    "address": "2370 Laurel Ave",
+    "location": "Fort Harmon, TX, 75112",
+    "phoneNumber": "(555) 555-0110",
+    "coordinates": [
+      -97.32,
+      32.87
+    ]
+  },
+  {
+    "clinicId": "13",
+    "name": "Fort Harmon",
+    "address": "2507 Hickory Rd",
+    "location": "Fort Harmon, TX, 75113",
+    "phoneNumber": "(555) 555-0111",
+    "coordinates": [
+      -97.33,
+      32.75
+    ]
+  },
+  {
+    "clinicId": "14",
+    "name": "Las Lomas",
+    "address": "2644 Magnolia Dr",
+    "location": "Riverside, TX, 75114",
+    "phoneNumber": "(555) 555-0112",
+    "coordinates": [
+      -96.94,
+      32.88
+    ]
+  },
+  {
+    "clinicId": "15",
+    "name": "Hillcrest",
+    "address": "2781 Chestnut St",
+    "location": "Hillcrest, TX, 75115",
+    "phoneNumber": "(555) 555-0113",
+    "coordinates": [
+      -97.17,
+      32.82
+    ]
+  },
+  {
+    "clinicId": "232",
+    "name": "Cedar Grove",
+    "address": "2918 Poplar Way",
+    "location": "Cypress, TX, 77433",
+    "phoneNumber": "(555) 555-0114",
+    "coordinates": [
+      -95.7328,
+      29.97038
+    ]
+  },
+  {
+    "clinicId": "534",
+    "name": "Pine Hollow",
+    "address": "3055 Spruce Ln",
+    "location": "Tomball, TX, 77377",
+    "phoneNumber": "(555) 555-0115",
+    "coordinates": [
+      -95.634506,
+      30.090584
+    ]
+  },
+  {
+    "clinicId": "618",
+    "name": "Willow Creek",
+    "address": "3192 Alder Rd",
+    "location": "Katy, TX, 77449",
+    "phoneNumber": "(555) 555-0116",
+    "coordinates": [
+      -95.7698592170752,
+      29.816892046032862
+    ]
+  },
+  {
+    "clinicId": "358",
+    "name": "Oak Meadow",
+    "address": "3329 Linden Ave",
+    "location": "Spring, TX, 77379",
+    "phoneNumber": "(555) 555-0117",
+    "coordinates": [
+      -95.526024,
+      30.022192
+    ]
+  },
+  {
+    "clinicId": "603",
+    "name": "Maple Ridge",
+    "address": "3466 Cypress Ct",
+    "location": "Spring, TX, 77379",
+    "phoneNumber": "(555) 555-0118",
+    "coordinates": [
+      -95.5218381705355,
+      30.0825439254294
+    ]
+  },
+  {
+    "clinicId": "331",
+    "name": "Birch Park",
+    "address": "3603 Redwood Dr",
+    "location": "Houston, TX, 77079",
+    "phoneNumber": "(555) 555-0119",
+    "coordinates": [
+      -95.59058,
+      29.77018
+    ]
+  },
+  {
+    "clinicId": "357",
+    "name": "Aspen Trail",
+    "address": "3740 Hazel St",
+    "location": "Houston, TX, 77388",
+    "phoneNumber": "(555) 555-0120",
+    "coordinates": [
+      -95.46865,
+      30.05842
+    ]
+  },
+  {
+    "clinicId": "335",
+    "name": "Elm Crossing",
+    "address": "3877 Holly Ln",
+    "location": "Katy, TX, 77494",
+    "phoneNumber": "(555) 555-0121",
+    "coordinates": [
+      -95.81886,
+      29.72315
+    ]
+  },
+  {
+    "clinicId": "213",
+    "name": "Juniper Hills",
+    "address": "4014 Rowan Rd",
+    "location": "Magnolia, TX, 77354",
+    "phoneNumber": "(555) 555-0122",
+    "coordinates": [
+      -95.60424,
+      30.20417
+    ]
+  },
+  {
+    "clinicId": "610",
+    "name": "Sycamore Bend",
+    "address": "4151 Ash Blvd",
+    "location": "Houston, TX, 77083",
+    "phoneNumber": "(555) 555-0123",
+    "coordinates": [
+      -95.64329227,
+      29.70049252
+    ]
+  },
+  {
+    "clinicId": "999",
+    "name": "Distant Valley",
+    "address": "4288 Beech Ave",
+    "location": "Austin, TX, 78701",
+    "phoneNumber": "(555) 555-0124",
+    "coordinates": [
+      -97.7431,
+      30.2672
+    ]
+  }
+]

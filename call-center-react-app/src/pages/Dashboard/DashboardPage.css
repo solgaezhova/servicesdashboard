@@ -1,0 +1,5 @@
+/* Page heading block: spacing matched to the production UI */
+.neu-spacing > h1 + h2 { margin-top: 1.25rem !important; }
+.neu-spacing > h2 + div { margin-top: 1rem !important; }
+
+.dashboard-container { max-width: 640px; margin-inline: auto; }

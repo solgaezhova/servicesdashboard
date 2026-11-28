@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.env.local
+*.log
+call-center-dashboard-app/wwwroot/

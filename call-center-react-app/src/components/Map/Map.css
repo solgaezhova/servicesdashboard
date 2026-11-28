@@ -1,0 +1,12 @@
+.map { position: relative; height: 520px; width: 100%; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12); }
+@media (max-width: 575.98px) { .map { height: 420px; } }
+
+/* OpenStreetMap (Leaflet) variant */
+.osm-map { height: 100%; width: 100%; font-family: var(--neu-font); }
+.osm-pin { background: none; border: 0; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.3)); }
+.osm-map .leaflet-popup-content-wrapper { border-radius: 8px; }
+.osm-map .leaflet-popup-content { margin: 10px 12px; line-height: 1.4; }
+.osm-map .leaflet-popup-content .neu-display-6 { font-size: 1.05rem; line-height: 1.3; }
+.osm-map .leaflet-popup-content-wrapper { box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25); }
+.osm-map .leaflet-popup-close-button { color: var(--neu-gray-70) !important; font-size: 20px !important; }
+.osm-map .leaflet-popup-content { padding-right: 12px; }
