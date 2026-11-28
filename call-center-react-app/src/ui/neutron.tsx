@@ -1,5 +1,5 @@
 /**
- * Local stand-in for `@neutron/react` (HCA's private design system).
+ * Local stand-in for `@neutron/react` (a private design system).
  *
  * vite.config.ts and tsconfig.json alias `@neutron/react` to this file, so the app's components
  * import it unchanged. Only the components and props the app uses are implemented.

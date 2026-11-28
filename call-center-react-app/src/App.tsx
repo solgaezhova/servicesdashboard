@@ -6,6 +6,7 @@ import { NeuApp } from '@neutron/react';
 
 // Define the Base Application Layout
 import '@/App.css';
+import { APP_NAME } from '@/appConfig';
 import AppHeader from '@/components/AppHeader';
 import AppFooter from '@/components/AppFooter';
 import AppLoading from '@/components/AppLoading';
@@ -28,7 +29,7 @@ const AppRoutes = () => {
 // Define the main Application Layout
 // This layout includes the header, content, and footer sections
 const AppLayout = () => {
-  const applicationTitle = 'Urgent Care Services Dashboard';
+  const applicationTitle = APP_NAME;
 
   return (
     <div className="d-flex h-100">

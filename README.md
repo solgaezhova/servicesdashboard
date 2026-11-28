@@ -1,6 +1,6 @@
-# UC Services Dashboard
+# Clinic Services Dashboard
 
-React app that lets call-center staff find which urgent care clinics have qualified staff for a service
+React app that lets call-center staff find which clinics have qualified staff for a service
 today or tomorrow, with nearby clinics shown as a list or on a map.
 
 This repository holds a restored copy of the React frontend (`call-center-react-app`) that runs
@@ -25,14 +25,20 @@ GitHub Pages site into `dist/`.
   `/api/servicesdashboard` from `src/mocks/data/*.json`. Nearby clinics are computed like the
   production stored procedure: the selected clinic (distance `0.0`) plus every clinic within 20 miles.
   Clinic names are fictional.
-- **Design system**: HCA's private `@neutron/react` is replaced by `src/ui/neutron.tsx` + `src/ui/neutron.css`
+- **Design system**: the private `@neutron/react` design system is replaced by `src/ui/neutron.tsx` + `src/ui/neutron.css`
   (same component props, custom styles). The alias lives in `vite.config.ts` and `tsconfig.json`.
 - **Map**: without an Azure Maps key, the map view uses Leaflet with a CARTO/OpenStreetMap basemap
   (`src/components/Map/OpenStreetMap.tsx`). Set `VITE_AZURE_MAPS_KEY` to use Azure Maps instead.
 
 ## Deployment
 
-Every push to `main` runs the tests, builds the mock-data site and publishes it to GitHub Pages
-(`.github/workflows/deploy-pages.yml`). In the repository settings, set **Pages → Source** to **GitHub Actions**.
+**Vercel (recommended, works with a private repo):** in Vercel choose *Add New → Project*, import this
+GitHub repository and keep the defaults; `vercel.json` sets the build. Every push to `main` deploys to
+production, and every pull request gets its own preview URL.
+
+**GitHub Pages (optional):** run the *Deploy to GitHub Pages (manual)* workflow from the Actions tab, with
+**Settings → Pages → Source** set to **GitHub Actions**. This needs a public repository, or GitHub Pro for a private one.
+
+CI (`.github/workflows/ci.yml`) runs the tests and a build on every push and pull request.
 
 See `RESTORATION_NOTES.md` for which files were restored exactly from the original code and which were reconstructed.

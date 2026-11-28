@@ -8,6 +8,7 @@ import NearbyClinicsResults from '@/components/NearbyClinicsResults';
 import type { Certification, DashboardClinic } from '@/models';
 import { buildMarkers, formatDashboardDate, getOrFetchDashboardData, validateCoordinates } from '@/dashboardUtils';
 import './DashboardPage.css';
+import { APP_NAME } from '@/appConfig';
 
 type DashboardCache = { [key: string]: { data: DashboardClinic[]; timestamp: number } };
 
@@ -209,7 +210,7 @@ const DashboardPage = () => {
   return (
     <div className="mt-2 mt-xxl-6">
       <NeuSpacing kind="standard" size="sm" className="text-center">
-        <h1 className="mt-1 px-3 neu-display-2 neu-text-blue-80">Urgent Care Services Dashboard</h1>
+        <h1 className="mt-1 px-3 neu-display-2 neu-text-blue-80">{APP_NAME}</h1>
         <h2 className="mt-1 px-3 neu-display-6 neu-text-gray-70">Select a clinic and service to find qualified staff and their available hours</h2>
         <div className="neu-display-5 neu-text-blue-70 mt-xxl-1">{new Date().toLocaleDateString('en-US')}</div>
       </NeuSpacing>

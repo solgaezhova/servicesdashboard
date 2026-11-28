@@ -3,7 +3,7 @@
 // Modes:
 //   default  (npm run dev / build)     -> real backend; build goes to ../call-center-dashboard-app/wwwroot
 //   mock     (npm run dev:mock)        -> mock API, no backend
-//   pages    (npm run build:pages)     -> mock API, static build in ./dist for GitHub Pages
+//   pages    (npm run build:pages)     -> mock API, static build in ./dist (Vercel or GitHub Pages)
 import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import path from 'node:path';
@@ -23,12 +23,12 @@ const cleanAssets = (): Plugin => ({
 export default defineConfig(({ mode }) => {
   const pages = mode === 'pages';
   return {
-    // GitHub Pages serves the project at https://<user>.github.io/<repo>/
-    base: pages ? process.env.PAGES_BASE ?? '/servicesdashboard/' : '/',
+    // Vercel serves from the domain root (it sets VERCEL=1); GitHub Pages serves from /<repo>/.
+    base: pages ? process.env.PAGES_BASE ?? (process.env.VERCEL ? '/' : '/servicesdashboard/') : '/',
     plugins: [react(), ...(pages ? [] : [cleanAssets()])],
     resolve: {
       alias: {
-        // Local stand-in for HCA's private design system. Remove this line to use the real package.
+        // Local stand-in for the private design system. Remove this line to use the real package.
         '@neutron/react': path.resolve(__dirname, 'src/ui/neutron.tsx'),
         '@': path.resolve(__dirname, 'src'),
       },

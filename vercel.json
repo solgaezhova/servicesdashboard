@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "cd call-center-react-app && npm ci",
+  "buildCommand": "cd call-center-react-app && VITE_BUILD_NUMBER=$(echo ${VERCEL_GIT_COMMIT_SHA:-local} | cut -c1-7) npm run build:pages",
+  "outputDirectory": "call-center-react-app/dist",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
