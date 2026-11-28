@@ -18,13 +18,12 @@
       "vitest/globals",
       "@testing-library/jest-dom"
     ],
-    "baseUrl": ".",
     "paths": {
       "@neutron/react": [
-        "src/ui/neutron.tsx"
+        "./src/ui/neutron.tsx"
       ],
       "@/*": [
-        "src/*"
+        "./src/*"
       ]
     }
   },

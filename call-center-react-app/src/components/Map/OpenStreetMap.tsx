@@ -6,8 +6,9 @@
  * - Popup with name, distance, hours, address and phone opens on hover, or on tap on touch devices.
  * - The view fits all markers; falls back to options.center / options.zoom.
  *
- * Basemap: CARTO "Voyager" (light road style, close to Azure Maps' default road style), data © OpenStreetMap.
- * Free for development and low-traffic use with attribution; heavy production traffic needs a commercial tile plan.
+ * Basemap: OpenStreetMap standard tiles by default (no API key). Fine for development and demos;
+ * heavy traffic must use another provider (OSM tile usage policy). Override with VITE_MAP_TILE_URL and
+ * VITE_MAP_TILE_ATTRIBUTION, e.g. a Stadia/MapTiler/Esri URL that includes your own key.
  */
 import { useEffect, useMemo } from 'react';
 import { MapContainer, TileLayer, Marker, Popup, ZoomControl, useMap } from 'react-leaflet';
@@ -17,6 +18,11 @@ import type { MapProps } from './Map';
 import './Map.css';
 
 type MarkerData = NonNullable<MapProps['markers']>[number];
+
+const TILE_URL = import.meta.env.VITE_MAP_TILE_URL || 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+const TILE_ATTRIBUTION =
+  import.meta.env.VITE_MAP_TILE_ATTRIBUTION || '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
+const IS_DEFAULT_TILES = !import.meta.env.VITE_MAP_TILE_URL;
 
 const pinIcon = (selected: boolean) =>
   L.divIcon({
@@ -77,10 +83,11 @@ const OpenStreetMap = ({ options, markers = [], dateSelected }: MapProps) => {
         {/* Same position as the Azure version's ZoomControl ('top-right') */}
         <ZoomControl position="topright" />
         <TileLayer
-          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
-          url="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png"
-          subdomains="abcd"
+          attribution={TILE_ATTRIBUTION}
+          url={TILE_URL}
           maxZoom={19}
+          // Muted colors on the default OSM tiles, closer to the Azure Maps road style
+          className={IS_DEFAULT_TILES ? 'osm-tiles--muted' : undefined}
         />
         <FitBounds points={points} />
         {markers.map((marker, idx) => (

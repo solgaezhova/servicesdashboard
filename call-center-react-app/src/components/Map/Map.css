@@ -10,3 +10,4 @@
 .osm-map .leaflet-popup-content-wrapper { box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25); }
 .osm-map .leaflet-popup-close-button { color: var(--neu-gray-70) !important; font-size: 20px !important; }
 .osm-map .leaflet-popup-content { padding-right: 12px; }
+.osm-tiles--muted { filter: saturate(0.55) brightness(1.04) contrast(0.95); }
