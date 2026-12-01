@@ -50,7 +50,7 @@
     "location": "Grand Meadows, TX, 75106",
     "phoneNumber": "(555) 555-0104",
     "coordinates": [
-      -97.0,
+      -97,
       32.75
     ]
   },
@@ -272,6 +272,17 @@
     "coordinates": [
       -97.7431,
       30.2672
+    ]
+  },
+  {
+    "clinicId": "777",
+    "name": "The Woodlands",
+    "address": "4290 Research Forest Dr",
+    "location": "The Woodlands, TX, 77381",
+    "phoneNumber": "(555) 555-0125",
+    "coordinates": [
+      -95.4949,
+      30.1658
     ]
   }
 ]
