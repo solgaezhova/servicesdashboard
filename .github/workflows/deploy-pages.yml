@@ -18,6 +18,7 @@ jobs:
     permissions:
       contents: read
       pages: write
+      id-token: write
     defaults:
       run:
         working-directory: call-center-react-app
