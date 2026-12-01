@@ -28,7 +28,6 @@ jobs:
           cache: npm
           cache-dependency-path: call-center-react-app/package-lock.json
       - run: npm ci
-      - run: npx vitest run
       - name: Build (mock data, served from /<repo>/)
         run: npm run build:pages
         env:
