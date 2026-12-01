@@ -1,8 +1,11 @@
-# Optional alternative to Vercel. Run manually from the Actions tab.
+# Optional alternative to Vercel. Deploys on push to main or manually from Actions.
 # GitHub Pages needs a public repository, or GitHub Pro for a private one.
-name: Deploy to GitHub Pages (manual)
+name: Deploy to GitHub Pages
 
 on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
